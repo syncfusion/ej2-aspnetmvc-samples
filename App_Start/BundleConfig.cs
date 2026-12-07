@@ -18,9 +18,9 @@ namespace EJ2MVCSampleBrowser
 
             var cssBundle = new StyleBundle("~/Content/css");
             #if RELEASE
-                cssBundle.Include("~/Content/site.min.css");    
+                cssBundle.Include("~/Content/Site.min.css");    
             #else
-                cssBundle.Include("~/Content/site.css");
+                cssBundle.Include("~/Content/Site.css");
             #endif
             
             bundles.Add(cssBundle);
